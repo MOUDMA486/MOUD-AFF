@@ -1,0 +1,6 @@
+{
+  "name": "MOUD AFF",
+  "description": "Application fintech guinéenne simulée (Démo) - Transferts, Demandes, Paiement de factures, Portefeuille Crypto (BTC, ETH, USDT, BNB, SOL), QR Codes et Sécurité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
